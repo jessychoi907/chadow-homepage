@@ -60,19 +60,8 @@ a { color: inherit; }
 .tagline {
   font-size: 18px;
   color: var(--muted);
-  margin: 24px 0 32px;
+  margin: 24px 0 0;
 }
-
-.button {
-  display: inline-block;
-  padding: 12px 28px;
-  border-radius: 999px;
-  background: var(--accent);
-  color: #fff;
-  text-decoration: none;
-  font-weight: 600;
-}
-.button:hover { opacity: 0.85; }
 
 .section {
   padding: 80px 24px;
