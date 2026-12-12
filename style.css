@@ -100,6 +100,9 @@ a { color: inherit; }
 }
 .profile p { margin: 0; font-size: 15px; line-height: 20px; }
 
+.en { color: var(--muted); }
+.en.first { margin-top: 32px; }
+
 .avatar {
   display: block;
   width: 80px;
