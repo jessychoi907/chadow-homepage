@@ -3,7 +3,7 @@
   --muted: #666;
   --bg: #ffffff;
   --bg-alt: #f6f5f3;
-  --accent: #1a1a1a;
+  --accent: #1f2a44;
   --max: 960px;
 }
 
@@ -35,7 +35,7 @@ a { color: inherit; }
   border-bottom: 1px solid #eee;
 }
 
-.logo-small { height: 22px; display: block; }
+.logo-small { height: 30px; display: block; }
 
 .site-header nav a {
   margin-left: 20px;
