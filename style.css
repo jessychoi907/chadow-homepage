@@ -98,7 +98,9 @@ a { color: inherit; }
   gap: 24px;
   align-items: center;
 }
-.profile p { margin: 0; font-size: 15px; line-height: 20px; }
+.profile p { margin: 0; }
+.profile p + p { margin-top: 4px; }
+.bio-first { margin-top: 24px; }
 
 .en { color: var(--muted); }
 .en.first { margin-top: 32px; }
