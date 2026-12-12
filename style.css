@@ -55,7 +55,7 @@ a { color: inherit; }
   padding: 80px 24px;
 }
 
-.logo-large { width: min(697px, 95vw); height: auto; }
+.logo-large { width: min(793px, 95vw); height: auto; }
 
 .tagline {
   font-size: 18px;
