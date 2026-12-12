@@ -100,10 +100,11 @@ a { color: inherit; }
 }
 .profile p { margin: 0; }
 .profile p + p { margin-top: 4px; }
-.bio-first { margin-top: 24px; }
+.section > p.bio-first { margin-top: 24px; }
 
+.section > p { margin-top: 0; margin-bottom: 2px; }
 .en { color: var(--muted); }
-.en.first { margin-top: 32px; }
+.section > p.en.first { margin-top: 16px; }
 
 .avatar {
   display: block;
