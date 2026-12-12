@@ -104,27 +104,14 @@ a { color: inherit; }
 .card h3 { margin: 0 0 8px; font-size: 18px; }
 .card p { margin: 0; color: var(--muted); }
 
-.profile {
-  display: flex;
-  gap: 32px;
-  align-items: flex-start;
-}
 .avatar {
-  flex: 0 0 160px;
+  display: block;
   width: 160px;
   height: 160px;
+  margin-bottom: 8px;
   border-radius: 50%;
-  background: #ddd;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 44px;
-  font-weight: 700;
-  color: #fff;
   object-fit: cover;
 }
-.profile h3 { margin: 0; font-size: 22px; }
-.role { margin: 4px 0 12px; color: var(--muted); }
 
 .contact-list {
   list-style: none;
@@ -151,6 +138,4 @@ a { color: inherit; }
 
 @media (max-width: 600px) {
   .site-header nav a { margin-left: 12px; font-size: 14px; }
-  .profile { flex-direction: column; align-items: center; text-align: center; }
-  .section { padding: 60px 20px; }
-}
+  
