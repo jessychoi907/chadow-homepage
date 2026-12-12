@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHADOW</title>
+  <meta name="description" content="CHADOW 공식 홈페이지">
+  <link rel="icon" href="images/logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#top" class="brand"><img src="images/logo.svg" alt="CHADOW 로고" class="logo-small"></a>
+    <nav>
+      <a href="#business">비즈니스</a>
+      <a href="#about">소개</a>
+      <a href="#contact">연락처</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img src="images/logo.svg" alt="CHADOW" class="logo-large">
+      <!-- TODO: 한 줄 슬로건으로 바꿔 주세요 -->
+      <p class="tagline">[여기에 CHADOW를 한 줄로 소개하는 문장이 들어갑니다]</p>
+      <a href="#contact" class="button">문의하기</a>
+    </section>
+
+    <section id="business" class="section">
+      <h2>CHADOW 소개</h2>
+      <!-- TODO: 실제 비즈니스 설명으로 바꿔 주세요 -->
+      <p>[CHADOW가 어떤 일을 하는지, 누구를 위한 서비스인지 2~3문장으로 소개하는 자리입니다.]</p>
+      <div class="cards">
+        <div class="card">
+          <h3>[서비스 1]</h3>
+          <p>[간단한 설명]</p>
+        </div>
+        <div class="card">
+          <h3>[서비스 2]</h3>
+          <p>[간단한 설명]</p>
+        </div>
+        <div class="card">
+          <h3>[서비스 3]</h3>
+          <p>[간단한 설명]</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <h2>대표 소개</h2>
+      <div class="profile">
+        <!-- TODO: 프로필 사진이 있으면 images/ 폴더에 넣고 아래 div를 img로 바꿔 주세요 -->
+        <div class="avatar" aria-hidden="true">J</div>
+        <div>
+          <h3>Jessy</h3>
+          <p class="role">[직함, 예: CHADOW 대표]</p>
+          <!-- TODO: 실제 소개글로 바꿔 주세요 -->
+          <p>[경력, CHADOW를 시작하게 된 이야기 등을 짧게 소개하는 자리입니다.]</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>연락처</h2>
+      <p>궁금한 점이 있으시면 편하게 연락 주세요.</p>
+      <ul class="contact-list">
+        <!-- TODO: 실제 이메일 주소로 바꿔 주세요 (두 군데 모두) -->
+        <li><span>이메일</span><a href="mailto:hello@example.com">hello@example.com</a></li>
+        <!-- 필요하면 전화번호, 인스타그램 등을 추가할 수 있습니다 -->
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> CHADOW. All rights reserved.</p>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
