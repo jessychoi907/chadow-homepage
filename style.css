@@ -35,7 +35,7 @@ a { color: inherit; }
   border-bottom: 1px solid #eee;
 }
 
-.logo-small { height: 28px; display: block; }
+.logo-small { height: 28px; display: block; margin-left: -17px; }
 
 .site-header nav a {
   margin-left: 20px;
@@ -55,7 +55,7 @@ a { color: inherit; }
   padding: 80px 24px;
 }
 
-.logo-large { width: min(630px, 90vw); height: auto; }
+.logo-large { width: min(697px, 95vw); height: auto; }
 
 .tagline {
   font-size: 18px;
