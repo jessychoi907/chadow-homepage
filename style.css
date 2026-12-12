@@ -107,9 +107,9 @@ a { color: inherit; }
 .profile {
   display: flex;
   gap: 24px;
-  align-items: flex-start;
+  align-items: center;
 }
-.profile p:first-child { margin-top: 0; }
+.profile p { margin: 0; font-size: 15px; line-height: 20px; }
 
 .avatar {
   display: block;
