@@ -106,6 +106,7 @@ a { color: inherit; }
 .section > p.en.first.tagline-en { margin-top: 40px; }
 .section > p.tagline-en { font-weight: 600; }
 
+.section p { font-size: 14px; }
 .section > p { margin-top: 0; margin-bottom: 2px; }
 .en { color: var(--muted); }
 .section > p.en.first { margin-top: 16px; }
