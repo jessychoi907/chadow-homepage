@@ -101,6 +101,10 @@ a { color: inherit; }
 .profile p { margin: 0; }
 .profile p + p { margin-top: 4px; }
 .section > p.bio-first { margin-top: 24px; }
+.section > p.tagline-kr { font-weight: 600; }
+.section > p.story { margin-top: 14px; }
+.section > p.en.first.tagline-en { margin-top: 40px; }
+.section > p.tagline-en { font-weight: 600; }
 
 .section > p { margin-top: 0; margin-bottom: 2px; }
 .en { color: var(--muted); }
