@@ -58,7 +58,7 @@ a { color: inherit; }
 .logo-large { width: min(793px, 95vw); height: auto; }
 
 .tagline {
-  font-size: 18px;
+  font-size: 15px;
   color: var(--muted);
   margin: 24px 0 0;
 }
