@@ -106,7 +106,15 @@ a { color: inherit; }
 .section > p.en.first.tagline-en { margin-top: 40px; }
 .section > p.tagline-en { font-weight: 600; }
 
-.section p { font-size: 13px; }
+.section p, .section li { font-size: 13px; }
+.section h3 { font-size: 15px; margin: 28px 0 8px; }
+.section > h3 { margin: 28px auto 8px; }
+.section .list { margin: 0; padding-left: 18px; }
+.section > .list { margin: 0 auto; }
+.section .list li { margin-bottom: 2px; }
+.en-block { margin-top: 48px; }
+.en-block p { margin: 0 0 2px; }
+.en-block, .en-block h3 { color: var(--muted); }
 .section > p { margin-top: 0; margin-bottom: 2px; }
 .en { color: var(--muted); }
 .section > p.en.first { margin-top: 16px; }
