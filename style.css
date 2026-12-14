@@ -58,10 +58,7 @@ a { color: inherit; }
 .logo-large { width: min(793px, 95vw); height: auto; }
 
 .tagline {
-  font-family: "Cormorant Garamond", Garamond, "Times New Roman", serif;
-  font-weight: 600;
-  font-size: 18px;
-  letter-spacing: 0.02em;
+  font-size: 15px;
   color: var(--muted);
   margin: 24px 0 0;
 }
